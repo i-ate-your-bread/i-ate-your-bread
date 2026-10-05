@@ -1,6 +1,6 @@
 <p align="center"> $\color{lightblue}{\text{════════════════ ཐི༏ཋྀ ════════════════ }}$ </p> </p>
 
-![Alt text](https://files.catbox.moe/v2f8dj.gif)
+![Alt text](https://user.uploads.dev/file/7713e92f364811f2251f800f03f73f96.gif)
 
 <p align="center"> $\color{lightblue}{\text{════════════════════════════════ }}$ </p> </p>
 
@@ -18,7 +18,7 @@
 
 <p align="center"> $\color{blue}{\text{ ᴮᵉ ᵒᵒᵐᶠ, ⁱ ᵖʳᵒᵐⁱˢᵉ ⁱ ᵈᵒⁿᵗ ᵇⁱᵗᵉ .ᐟ }}$ </p>
 
-![Alt text](https://files.catbox.moe/630z63.png)
+![Alt text](https://user.uploads.dev/file/5b2a09e5734abe31d3b07c14ccf44e5d.png)
 
 
 [⚓︎༄.°](https://www.youtube.com/watch?v=585ac0amIH4 ) ⸝⸝ [ ࣪˖ ִֶָ𐀔.](https://www.youtube.com/watch?v=3Xw-9OE1j-Y) ⸝⸝ [𖢻˖°.](https://www.youtube.com/watch?v=o6flxGrbmCw) ⸝⸝ [ ๋࣭  ͙͘͡★](https://www.youtube.com/watch?v=84UfQLzYWws) - ⋮ ♯ .˚₊ѕσηgѕ⋆ 🎧
